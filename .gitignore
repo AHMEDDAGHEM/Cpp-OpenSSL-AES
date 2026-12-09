@@ -1,0 +1,12 @@
+x64/
+Debug/
+Release/
+.vs/
+*.VC.db
+*.VC.opendb
+*.user
+*.suo
+*.exe
+*.pdb
+*.ilk
+*.obj
